@@ -1,3 +1,6 @@
+// Tideline Curling entrypoint: hands in the melt-lane curling game in game/, its four real
+// screenshots, and the judge dossier. The sheet, house, brush trail, end, hammer and score
+// are all drawn by game/src/main.js; physics, AI skip and procedural audio live beside it.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
