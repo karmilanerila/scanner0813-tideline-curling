@@ -1,8 +1,8 @@
 # Tideline Curling — read the melt, call the shot
 
-[![make.fun bounty](https://make.fun/badges/bounty/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![make.fun rank](https://make.fun/badges/rank/best-curling-game-20261228-2125/karmilanerila/scanner0813-tideline-curling.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![make.fun reward](https://make.fun/badges/reward/best-curling-game-20261228-2125/karmilanerila/scanner0813-tideline-curling.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun rank](https://make.fun/badge/best-curling-game-20261228-2125/karmilanerila/scanner0813-tideline-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun reward](https://make.fun/badge/best-curling-game-20261228-2125/karmilanerila/scanner0813-tideline-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
 
 A complete, original curling game for the desktop browser, built for the
 [make.fun curling bounty](https://make.fun/bounty/best-curling-game-20261228-2125).
